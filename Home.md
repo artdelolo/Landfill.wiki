@@ -1,1 +1,1 @@
-### Welcome to the Landfill wiki!
+# Welcome to the Landfill wiki!
