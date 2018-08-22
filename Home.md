@@ -2,4 +2,4 @@
 
 **This is the start of the day!**
 
-[Let's get started][www.artlolo.com]
+[Let's get started](www.artlolo.com)
